@@ -91,20 +91,17 @@
 
 <!-- LEFT COLUMN : ANIME -->
 <td width="50%" valign="top">
-  <h3>🎌 Anime Activity</h3>
+
   <img src="https://raw.githubusercontent.com/Gokul-ram-j/Gokul-ram-j/main/metrics-anilist-anime.svg" width="100%"/>
-  <br/>
-  <img src="https://raw.githubusercontent.com/Gokul-ram-j/Gokul-ram-j/main/metrics-anilist-characters.svg" width="100%"/>
+
 </td>
 
 <!-- RIGHT COLUMN : CODING -->
 <td width="50%" valign="top">
-  <h3>⏰ Coding Activity</h3>
-  <img src="./metrics-wakatime.svg" width="100%"/>
-  <br/><br/>
-  <h3>🗳️ LeetCode Activity</h3>
   
   ![LeetCode Stats](./metrics-leetcode.svg)
+    <br/>
+  <img src="https://raw.githubusercontent.com/Gokul-ram-j/Gokul-ram-j/main/metrics-anilist-characters.svg" width="100%"/>
 </td>
 
 </tr>
